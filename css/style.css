@@ -1,0 +1,350 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+.navbar {
+    background-color: rgba(4, 4, 4, 0.9);
+}
+
+.navbar li a{
+    text-underline-offset: 7px;
+}
+
+.navbar li:hover a{
+    text-decoration:#f5f5f5 underline;
+}
+
+/* & ======================================== */
+/* & ==============   Home  ================= */
+/* & ======================================== */
+
+.header {
+    height: 100vh;
+    background-image: url(../img/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.header h1 {
+    font-size: 4.5rem;
+}
+
+.layer {
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caption {
+    color: white;
+}
+
+/* .header span {
+    font-size: 40px;
+    text-align: center;
+}
+
+.header span::after{
+    content:"";
+    animation-name: text;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+    
+ 39 letters ==> 78 shit
+
+@keyframes text {
+    0%{
+        content: " De";
+    }
+    10%{
+        content: " Desi|";
+    }
+    20%{
+        content: " Design|";
+    }
+    30%{
+        content: " Designer|";
+    }
+    40%{
+        content: " Design|";
+    }
+    50%{
+        content: " De|";
+    }
+    60%{
+        content: " Devel|";
+    }
+    70%{
+        content: " Develop|";
+    }
+    80%{
+        content: " Developer|";
+    }
+    90%{
+        content: " Develo|";
+    }
+    95%{
+        content: " Deve|";
+    }
+    100%{
+        content: " De|";
+    }
+} */
+
+/* & ======================================== */
+/* & ==============  About  ================= */
+/* & ======================================== */
+
+.about p {
+    color: #6c757d;
+}
+.about h2 {
+    font-size: 32px;
+}
+
+.about span {
+    color: black;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 3%;
+    background-color: #cde1f8;
+}
+
+.bar1::after {
+    content: "";
+    width: 85%;
+    height: 100%;
+    background-color: #0078ff;
+}
+
+.bar2::after {
+    content: "";
+    width: 75%;
+    height: 100%;
+    background-color: #0078ff;
+}
+
+.bar3::after {
+    content: "";
+    width: 50%;
+    height: 100%;
+    background-color: #0078ff;
+}
+
+.bar4::after {
+    content: "";
+    width: 90%;
+    height: 100%;
+    background-color: #0078ff;
+}
+
+.about-underline {
+    width: 100px;
+    height: 3px;
+    background-color: #0078ff;
+}
+
+
+/* & ======================================== */
+/* & ============== Services ================ */
+/* & ======================================== */
+
+
+.Services {
+    height: 100vh;
+}
+
+.Services-underline {
+    width: 40px;
+    height: 3px;
+    background-color: #0078ff;
+}
+
+.item-services {
+    margin: 10px;
+    width: 31%;
+}
+
+.item-services:hover .serv{
+    color: #f5f5f5;
+    background-color: #0078ff;
+    border: rgb(205, 225, 248) solid 10px;
+    transition: all 500ms ease-out;
+}
+
+.Services p {
+    color: #6c757d;
+}
+
+.Services .serv {
+    margin: auto;
+    width: 120px;
+    height: 120px;
+    border: #0078ff solid 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* & ======================================== */
+/* & =============  counter  ================ */
+/* & ======================================== */
+
+.layer-col {
+    background-color: rgba(0, 120, 255, 0.7);
+}
+
+.counter .layer-img {
+    background-image: url(../img/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.counter .icon {
+    margin: auto;
+    width: 70px;
+    height: 70px;
+    border: #cde1f8 solid 10px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter i {
+    color: white;
+}
+
+.counter .p {
+    padding: 8rem 0;
+}
+
+/* & ======================================== */
+/* & ============== Portfolio =============== */
+/* & ======================================== */
+
+h2 {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px ;
+}
+
+.item-Portfolio span {
+    font-size: 12px;
+    color: #0078ff;
+}
+
+.item-Portfolio {
+    margin: 10px;
+    width: 31%;
+}
+
+.item-Portfolio img{
+    transition: all 0.7s;
+}
+
+.item-Portfolio:hover img{
+    transform: scale(1.2);
+}
+
+
+/* & ======================================== */
+/* & ============ Testimonials ============== */
+/* & ======================================== */
+
+
+.Testimonials .p {
+    padding: 10rem 0;
+}
+
+.Testimonials .layer-img {
+    background-image: url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+
+/* & ======================================== */
+/* & ===============  Blog  ================= */
+/* & ======================================== */
+
+
+.item-Blog {
+    margin: 10px;
+    width: 31%;
+}
+
+
+/* & ======================================== */
+/* & =============  CONTACT  ================ */
+/* & ======================================== */
+
+.CONTACT .layer-img {
+    background-image: url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.CONTACT li {
+    list-style: none;
+}
+
+.CONTACT .soc {
+    width: 40px;
+    height: 40px;
+    border: #0078ff solid 5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.CONTACT .soc i{
+    font-size: 12px;
+}
+
+.soc:hover{
+    color: #f5f5f5;
+    background-color: #0078ff;
+    border: rgb(205, 225, 248) solid 5px;
+    transition: all 500ms ease-out;
+}
+
+
+.input-group input {
+    width: 100%;
+    height: 20px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: black 1px solid;
+}
+
+textarea {
+    width: 100%;
+    height: 100px;
+    padding: 15px;
+}
+
+.call button {
+    background-color: #0078ff;
+    color: white;
+    border: transparent;
+    margin: 10px;
+    padding: 12px;
+}
